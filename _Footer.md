@@ -1,1 +1,0 @@
-[下一步](https://github.com/thx114/zdjl.UI-boot/wiki/2.%E5%BC%80%E5%A7%8B%E7%BC%96%E5%86%99)
