@@ -1,4 +1,3 @@
-# [zdjl.UI-boot](https://github.com/thx114/zdjl.UI-boot)
 ## 这是什么?
 这是一个自动精灵的js功能延伸，用于用户在此软件上更轻易部署自己的ui功能
 
