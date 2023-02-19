@@ -16,7 +16,7 @@
 | Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
 | n() | 换行 | text() | 换行 |
 | location() | 坐标 | <location> | | x,y | number / string<num%> , number / string<num%>
-
+| Ba() | 动效按钮 | button(0 | 动效按钮 | idname,JS,Imgs,size?,AnimationTime? | string, exp , array[string HTML\<img\>],number,number
 ## 额外属性
 | code | 功能 | 格式 |
 | --- | --- | --- |
