@@ -9,11 +9,13 @@
 | object() | 对象 | object() | 可包含其他变量的一个区域 | objectVars | 同servar: object{name:\<Var\>} / array[{name:name,value:\<Var\>}]
 | image() | 图片 | image() | 图片显示 | imageData | object{base64:<base64data>}
 | color() | 颜色 | String | 颜色设置 | color | string<#000000> / exp |
-| xy() | 坐标 | xy() | 坐标设置 | position | object{x:number / string<num%>,y:number / string<num%> }|
+| xy() | 位置 | xy() | 坐标设置 | position | object<location>|
 | area() | 区域 | area() | 区域设置 | screen_area | [x] |
 | jscode() | 函数 | jscode() | 键入函数 | js_function | [x] |
+| action() | 脚本动作 | action() | 设置动作 | script | object\<Action\> |
 | Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
-| n() | 换行 | text() | 换行 | 
+| n() | 换行 | text() | 换行 |
+| location() | 坐标 | <location> | | x,y | number / string<num%> , number / string<num%>
 
 ## 额外属性
 | code | 功能 | 格式 |
