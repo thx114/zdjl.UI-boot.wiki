@@ -9,7 +9,7 @@
 | object() | 对象 | object() | 可包含其他变量的一个区域 | objectVars | 同servar: object{name:\<Var\>} / array[{name:name,value:\<Var\>}]
 | image() | 图片 | image() | 图片显示 | imageData | object{base64:<base64data>}
 | color() | 颜色 | String | 颜色设置 | color | string<#000000> / exp |
-| xy() | 位置 | xy() | 坐标设置 | position | object<location>|
+| xy() | 位置 | xy() | 坐标设置 | location | object\<location\>|
 | area() | 区域 | area() | 区域设置 | screen_area | [x] |
 | jscode() | 函数 | jscode() | 键入函数 | js_function | [x] |
 | action() | 脚本动作 | action() | 设置动作 | script | object\<Action\> |
