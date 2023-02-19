@@ -1,3 +1,21 @@
+## 所有变量
+| code | 名称 | 数据类型 | ui效果 | 基础属性 | 格式 |
+| --- | --- | --- | --- | --- | --- |
+| string() | 字符串 | String | 输入框<string> | value | string / exp |
+| number() | 数值 | Number | 输入框<number> | number | number / exp |
+| bool() | 布尔值 | Bool | 单选框<bool> | value | bool / exp |
+| text() | 文本 | text() | 文本显示 | textContent | string / exp |
+| button() | 按钮 | button() | 按钮 | buttonText | string / exp |
+| object() | 对象 | object() | 可包含其他变量的一个区域 | objectVars | 同servar: object{name:\<Var\>} / array[{name:name,value:\<Var\>}]
+| image() | 图片 | image() | 图片显示 | imageData | object{base64:<base64data>}
+| color() | 颜色 | String | 颜色设置 | color | string<#000000> |
+| xy() | 坐标 | xy() | 坐标设置 | position | object{x:number / string<num%>,y:number / string<num%> }|
+| area() | 区域 | area() | 区域设置 | screen_area | [x] |
+| jscode() | 函数 | jscode() | 键入函数 | js_function | [x] |
+| Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
+| n() | 换行 | text() | 换行 | 
+
+## 可选属性
 | code | 功能 | 格式 |
 | --- | --- | --- |
 | **通用** |  |  |
