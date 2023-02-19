@@ -8,7 +8,7 @@
 | button() | 按钮 | button() | 按钮 | buttonText | string / exp |
 | object() | 对象 | object() | 可包含其他变量的一个区域 | objectVars | 同servar: object{name:\<Var\>} / array[{name:name,value:\<Var\>}]
 | image() | 图片 | image() | 图片显示 | imageData | object{base64:<base64data>}
-| color() | 颜色 | String | 颜色设置 | color | string<#000000> |
+| color() | 颜色 | String | 颜色设置 | color | string<#000000> / exp |
 | xy() | 坐标 | xy() | 坐标设置 | position | object{x:number / string<num%>,y:number / string<num%> }|
 | area() | 区域 | area() | 区域设置 | screen_area | [x] |
 | jscode() | 函数 | jscode() | 键入函数 | js_function | [x] |
