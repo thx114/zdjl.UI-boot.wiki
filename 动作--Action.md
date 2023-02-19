@@ -1,9 +1,11 @@
+## 所有动作 \<Action\>
 | 动作 | 类型 | 格式 |
 | --- | --- | --- |
 `new setvar()` | 设置变量 | object{name:\<Var\>}/ array[{name:name,value:\<Var\>}] 
 `js()` | 运行JS代码  | exp
 
-| 动作额外参数 | 作用 | 格式 |
+## 额外属性 
+| code | 作用 | 格式 |
 | --- | --- | --- |
 `.d() ` | 动作执行延迟,单位ms | number
 `.run` | 动作执行  | 
