@@ -16,7 +16,9 @@
 | Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
 | n() | 换行 | text() | 换行 |
 | location() | 坐标 | <location> | | x,y | number / string<num%> , number / string<num%>
-| Ba() | 动效按钮 | button(0 | 动效按钮 | idname,JS,Imgs,size?,AnimationTime? | string, exp , array[string HTML\<img\>],number,number
+| Ba() | 动效按钮 | button() | 动效按钮 | idname,JS,Imgs,size?,AnimationTime? | string, exp , array[string HTML\<img\>],number,number
+| textlist() | 提示列表 | object(text()) | 绿/红色的多条条件提示信息 | object | { 'exp函数表达式条件': ['提示信息文本',bool]   }
+
 ## 额外属性
 | code | 功能 | 格式 |
 | --- | --- | --- |
