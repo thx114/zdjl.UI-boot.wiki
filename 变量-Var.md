@@ -1,4 +1,4 @@
-## 所有变量
+## 所有变量 \<Var\>
 | code | 名称 | 数据类型 | ui效果 | 基础属性 | 格式 |
 | --- | --- | --- | --- | --- | --- |
 | string() | 字符串 | String | 输入框<string> | value | string / exp |
