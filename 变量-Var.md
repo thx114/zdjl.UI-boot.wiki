@@ -15,7 +15,7 @@
 | Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
 | n() | 换行 | text() | 换行 | 
 
-## 可选属性
+## 额外属性
 | code | 功能 | 格式 |
 | --- | --- | --- |
 | **通用** |  |  |
