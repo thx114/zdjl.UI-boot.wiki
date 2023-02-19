@@ -1,8 +1,8 @@
 ## 所有动作 \<Action\>
 | 动作 | 类型 | 格式 |
 | --- | --- | --- |
-`new setvar()` | 设置变量 | object{name:\<Var\>}/ array[{name:name,value:\<Var\>}] 
-`js()` | 运行JS代码  | exp
+new setvar() | 设置变量 | object{name:\<Var\>}/ array[{name:name,value:\<Var\>}] 
+js() | 运行JS代码  | exp
 
 ## 额外属性 
 | code | 作用 | 格式 |
