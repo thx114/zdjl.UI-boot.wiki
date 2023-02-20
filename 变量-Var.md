@@ -73,5 +73,6 @@
 `.colors` | 获取所有颜色 | 返回 string[] 或 string |
 `.xys` | 获取多运行条件的所有xy值 | 返回 array
 `.conditions` | 获取多运行条件 | 返回 array
+`.getallcolors` | 从屏幕获取所有寻找颜色条件的颜色值并重新设定 | 
 
    
