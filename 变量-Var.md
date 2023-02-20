@@ -56,6 +56,7 @@
 | **键值对象** |  
 `.apply` | 添加变量，与本体属性添加方法一致 | object { [name]:[object \<Var\>] }
 `.push` | 添加变量，与本体属性添加方法一致 | object { [name]:[object \<Var\>] }
+`.length` | 获取子变量数量 | 返回 number
 ||
 | **字符串** | 
 `.list()` | 设置 从列表选择 | array / exp
@@ -73,6 +74,6 @@
 `.colors` | 获取所有颜色 | 返回 string[] 或 string |
 `.xys` | 获取多运行条件的所有xy值 | 返回 array
 `.conditions` | 获取多运行条件 | 返回 array
-`.getallcolors` | 从屏幕获取所有寻找颜色条件的颜色值并重新设定 | 
+
 
    
