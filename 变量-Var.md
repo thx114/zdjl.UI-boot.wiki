@@ -70,7 +70,8 @@
 | **运行条件** | 
 `.x` | 获取单个运行条件的x值 | 
 `.y` | 获取单个运行条件的y值 | 
-`.colors` | 获取所有颜色 | 返回 [string] 或 string |
-`.xys` | 获取多运行条件的所有xy值 | 返回[{x,y}]
+`.colors` | 获取所有颜色 | 返回 string[] 或 string |
+`.xys` | 获取多运行条件的所有xy值 | 返回 array
+`.conditions` | 获取多运行条件 | 返回 array
 
    
