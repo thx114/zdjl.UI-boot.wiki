@@ -13,6 +13,7 @@
 | area() | 区域 | area() | 区域设置 | screen_area | [x] |
 | jscode() | 函数 | jscode() | 键入函数 | js_function | [x] |
 | action() | 脚本动作 | action() | 设置动作 | script | object\<Action\> |
+| condition() | 运行条件 | condition() | 设置运行条件 | condition | object\<condition\>
 | Switch() | 开关 | button() | on/off动效开关 | SwitchVarName, size?, AnimationTime? | string,number,number
 | n() | 换行 | text() | 换行 |
 | location() | 坐标 | <location> | | x,y | number / string<num%> , number / string<num%>
