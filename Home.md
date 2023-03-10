@@ -7,3 +7,5 @@
 ## 我该怎么使用
 ### [点此 移动到<部署>](https://github.com/thx114/zdjl.UI-boot/wiki/1.%E9%83%A8%E7%BD%B2)
 
+###just已被重构，更新到了2.0,本教程现在只适用于2.0
+
