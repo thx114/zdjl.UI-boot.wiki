@@ -2,9 +2,6 @@
 | 动作 | 类型 | 格式 |
 | --- | --- | --- |
 setvars() | 设置变量 | object{name:\<Var\>}/ array[{name:name,value:\<Var\>}] 
-js() | 运行JS代码  | exp
-gesture() | 单指手势  | array[<Action>]
-click() | 点击 | object\<location\>
 ## 额外属性 
 | code | 作用 | 格式 |
 | --- | --- | --- |
